@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://13107745.github.io/sitemap.xml
