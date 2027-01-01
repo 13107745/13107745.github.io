@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="rw1Shil3l6OkH3Ejjyzpl_vpW4m7D861YvCrSfa27TQ" />
-  <title>Telegram 电报排障与波场能量图文教程合集 | 13107745</title>
-  <meta name="description" content="汇总 Telegram 电报 +86 收不到验证码与 SMS Fee、苹果 App Store 账户停用更新、敏感内容限制解除、@SpamBot 双向申诉及波场 TRON 能量租赁省手续费图文排障指南。" />
+  <title>Telegram 与波场 TRON 开源技术排障文档目录 | 13107745</title>
+  <meta name="description" content="个人维护的开源中文技术排障文档目录，整理 Telegram 验证码、iOS 更新、敏感内容设置、官方申诉、中文安装包安全识别与 TRON 能量机制科普。" />
   <link rel="canonical" href="https://13107745.github.io/" />
   <style>
     :root {
@@ -17,6 +17,8 @@
       --primary: #0284c7;
       --primary-dark: #0369a1;
       --soft: #f0f9ff;
+      --notice-bg: #f8fafc;
+      --notice-border: #cbd5e1;
     }
     * { box-sizing: border-box; }
     body {
@@ -29,13 +31,23 @@
     .wrap {
       max-width: 960px;
       margin: 0 auto;
-      padding: 36px 18px 56px;
+      padding: 32px 18px 56px;
     }
+    .disclaimer-top {
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      font-size: 13px;
+      color: #334155;
+    }
+    .disclaimer-top strong { color: var(--text); }
     .hero {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 28px 26px;
+      padding: 26px;
       box-shadow: 0 8px 24px -10px rgba(15, 23, 42, 0.08);
       margin-bottom: 22px;
     }
@@ -52,7 +64,7 @@
     }
     h1 {
       margin: 0 0 10px;
-      font-size: 28px;
+      font-size: 26px;
       line-height: 1.3;
     }
     .hero p {
@@ -137,7 +149,7 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 20px 22px;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--muted);
     }
     .footer-card strong { color: var(--text); }
@@ -147,10 +159,16 @@
       font-weight: 600;
     }
     .footer-card ul {
-      margin: 10px 0 0;
+      margin: 10px 0 14px;
       padding-left: 18px;
     }
     .footer-card li { margin-bottom: 6px; }
+    .legal {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      font-size: 12.5px;
+      color: #64748b;
+    }
     @media (max-width: 720px) {
       .grid { grid-template-columns: 1fr; }
       h1 { font-size: 22px; }
@@ -159,81 +177,103 @@
 </head>
 <body>
   <main class="wrap">
-    <section class="hero">
-      <span class="badge">开源中文排障文档库 · 持续更新</span>
-      <h1>Telegram 电报常见问题与波场能量图文教程合集</h1>
-      <p>整理日常登录、更新、解封与链上省手续费 5 个高频痛点的实测排查步骤、高清图解与官方申诉模板。</p>
+    <section class="disclaimer-top" aria-label="Independent Documentation Notice">
+      <strong>Independent Documentation Notice / 非官方独立文档声明：</strong>
+      本站仅托管开源纯静态中文技术排障文档，与 Telegram FZ-LLC、Apple Inc.、TRON 官方均无任何从属或授权关系。本站<strong>不含任何登录表单、不收集任何手机号/验证码/密码或个人隐私、不提供任何第三方安装包下载</strong>，所有应用安装均引导前往官方 App Store、Google Play 或官网。
+      <br />
+      This static GitHub Pages site hosts independent troubleshooting guides only. It has no login forms, collects no credentials or personal data, and hosts no software downloads.
     </section>
 
-    <section class="grid" aria-label="核心排障教程列表">
+    <section class="hero">
+      <span class="badge">Static Technical Documentation · GitHub Pages</span>
+      <h1>Telegram 常见报错排障与波场 TRON 技术科普合集</h1>
+      <p>面向中文用户的公开排障笔记与反诈骗安全指南，覆盖短信验证机制、iOS 官方更新、敏感内容设置、官方申诉流程与链上费用科普。</p>
+    </section>
+
+    <section class="grid" aria-label="公开排障文档列表">
       <article class="card">
         <div>
-          <span class="tag">登录 / 验证码</span>
-          <h2><a href="https://13107745.github.io/telegram-sms-fee-86-fix/">+86 手机号弹 SMS Fee 收费与收不到验证码解决指南</a></h2>
-          <p>拆解 SMS Fee Required 原因、Too many attempts 24 小时冷却规则，以及 3 种低成本实测方案对比。</p>
+          <span class="tag">登录 / 验证码排查</span>
+          <h2><a href="https://13107745.github.io/telegram-sms-fee-86-fix/">+86 手机号弹 SMS Fee 与收不到验证码排查说明</a></h2>
+          <p>解析 SMS Fee Required 机制、Too many attempts 冷却期规则以及常见的网络与设备排查步骤。</p>
         </div>
         <div class="links">
-          <a class="btn" href="https://13107745.github.io/telegram-sms-fee-86-fix/">在线图文阅读</a>
-          <a class="btn-ghost" href="https://github.com/13107745/telegram-sms-fee-86-fix">GitHub 仓库</a>
+          <a class="btn" href="https://13107745.github.io/telegram-sms-fee-86-fix/">阅读文档</a>
+          <a class="btn-ghost" href="https://github.com/13107745/telegram-sms-fee-86-fix">GitHub 源码</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <span class="tag">iOS / App Store</span>
-          <h2><a href="https://13107745.github.io/telegram-ios-update-guide/">苹果更新 Telegram 弹出「账户已停用」免丢号处理手册</a></h2>
-          <p>讲解卸载 App 与删除 App 的关键区别、安全切换外区 Apple ID 步骤，避免误删导致聊天记录丢失或锁机。</p>
+          <span class="tag">iOS / App Store 更新</span>
+          <h2><a href="https://13107745.github.io/telegram-ios-update-guide/">苹果更新 Telegram 弹出「账户已停用」安全处理手册</a></h2>
+          <p>区分卸载 App 与删除 App，说明如何在不丢失本地记录、不登录 iCloud 的前提下通过官方商店更新应用。</p>
         </div>
         <div class="links">
-          <a class="btn" href="https://13107745.github.io/telegram-ios-update-guide/">在线图文阅读</a>
-          <a class="btn-ghost" href="https://github.com/13107745/telegram-ios-update-guide">GitHub 仓库</a>
+          <a class="btn" href="https://13107745.github.io/telegram-ios-update-guide/">阅读文档</a>
+          <a class="btn-ghost" href="https://github.com/13107745/telegram-ios-update-guide">GitHub 源码</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <span class="tag">群组 / 频道限制</span>
-          <h2><a href="https://13107745.github.io/telegram-sensitive-content-fix/">进群提示 This channel can't be displayed 敏感内容解除 3 步图解</a></h2>
-          <p>苹果 iOS、安卓与网页版通用步骤，附网页版无开关（号段底层锁定）等 3 种依然打不开的排查方法。</p>
+          <span class="tag">隐私与内容设置</span>
+          <h2><a href="https://13107745.github.io/telegram-sensitive-content-fix/">进群提示 This channel can't be displayed 排查图解</a></h2>
+          <p>说明苹果与谷歌应用商店内容过滤机制、官方网页版隐私设置路径以及不同原因的排查方式。</p>
         </div>
         <div class="links">
-          <a class="btn" href="https://13107745.github.io/telegram-sensitive-content-fix/">在线图文阅读</a>
-          <a class="btn-ghost" href="https://github.com/13107745/telegram-sensitive-content-fix">GitHub 仓库</a>
+          <a class="btn" href="https://13107745.github.io/telegram-sensitive-content-fix/">阅读文档</a>
+          <a class="btn-ghost" href="https://github.com/13107745/telegram-sensitive-content-fix">GitHub 源码</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <span class="tag">私聊限制 / 解封</span>
-          <h2><a href="https://13107745.github.io/telegram-spambot-unban-guide/">私聊红感叹号 / 双向限制 @SpamBot 官方申诉流程与英文模板</a></h2>
-          <p>识别临时限流、长期双向与永久封禁，附官方蓝勾机器人 4 步点选路径与 3 套高通过率英文申诉文案。</p>
+          <span class="tag">账号限制申诉</span>
+          <h2><a href="https://13107745.github.io/telegram-spambot-unban-guide/">私聊限制与 @SpamBot 官方申诉流程参考</a></h2>
+          <p>区分临时限流与双向联系人限制，整理官方蓝勾 @SpamBot 申诉路径与常见英文沟通参考模板。</p>
         </div>
         <div class="links">
-          <a class="btn" href="https://13107745.github.io/telegram-spambot-unban-guide/">在线图文阅读</a>
-          <a class="btn-ghost" href="https://github.com/13107745/telegram-spambot-unban-guide">GitHub 仓库</a>
+          <a class="btn" href="https://13107745.github.io/telegram-spambot-unban-guide/">阅读文档</a>
+          <a class="btn-ghost" href="https://github.com/13107745/telegram-spambot-unban-guide">GitHub 源码</a>
         </div>
       </article>
 
       <article class="card">
         <div>
-          <span class="tag">TRON / USDT</span>
-          <h2><a href="https://13107745.github.io/tron-usdt-energy-rental-guide/">波场 TRON 能量租赁省 60% 手续费与防 Approve 盗币指南</a></h2>
-          <p>讲清 100 sun 新费率下 65,000 与 131,000 能量差别、转账省 TRX 实测账单，以及 4 条零授权安全红线。</p>
+          <span class="tag">安装包安全科普</span>
+          <h2><a href="https://13107745.github.io/telegram-chinese-language-guide/">警惕第三方「中文安装包 / 免翻版」安全风险指南</a></h2>
+          <p>讲解如何识别山寨修改版客户端与木马风险，以及在官方正版客户端内配置中文语言的安全做法。</p>
         </div>
         <div class="links">
-          <a class="btn" href="https://13107745.github.io/tron-usdt-energy-rental-guide/">在线图文阅读</a>
-          <a class="btn-ghost" href="https://github.com/13107745/tron-usdt-energy-rental-guide">GitHub 仓库</a>
+          <a class="btn" href="https://13107745.github.io/telegram-chinese-language-guide/">阅读文档</a>
+          <a class="btn-ghost" href="https://github.com/13107745/telegram-chinese-language-guide">GitHub 源码</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">TRON 网络安全科普</span>
+          <h2><a href="https://13107745.github.io/tron-usdt-energy-rental-guide/">波场 TRON 能量机制与防范 Approve 授权风险指南</a></h2>
+          <p>介绍 TRON 链上能量与带宽计费模型，并重点提示防范恶意合约授权（Approve）的安全红线。</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://13107745.github.io/tron-usdt-energy-rental-guide/">阅读文档</a>
+          <a class="btn-ghost" href="https://github.com/13107745/tron-usdt-energy-rental-guide">GitHub 源码</a>
         </div>
       </article>
     </section>
 
     <section class="footer-card">
-      <strong>延伸图文知识库与防失联导航</strong>
+      <strong>延伸技术知识库与官方参考</strong>
       <ul>
-        <li>33 篇完整 Telegram / Apple ID 深度排障知识库：<a href="https://xhao88.com/knowledge">https://xhao88.com/knowledge</a></li>
-        <li>Telegram 电报账号选号与号龄对比指南：<a href="https://xhao88.com/telegram-account-buy">https://xhao88.com/telegram-account-buy</a></li>
-        <li>防失联统一导航（含免装 TG 网页在线客服与实用工具）：<a href="https://xhao3344.com">https://xhao3344.com</a></li>
+        <li>Telegram 官方下载与支持文档：<a href="https://telegram.org/" rel="noopener noreferrer">https://telegram.org/</a></li>
+        <li>Apple 官方支持中心：<a href="https://support.apple.com/" rel="noopener noreferrer">https://support.apple.com/</a></li>
+        <li>更多中文图文排障笔记归档：<a href="https://xhao88.com/knowledge" rel="noopener noreferrer">https://xhao88.com/knowledge</a></li>
       </ul>
+      <div class="legal">
+        Disclaimer: All guides on 13107745.github.io are static educational documentation published on GitHub Pages. No user login, credential input, payment form, or executable download exists anywhere on this site.
+      </div>
     </section>
   </main>
 </body>
